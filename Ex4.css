@@ -1,0 +1,41 @@
+
+
+@media(min-width:0px) and (max-width: 792px){
+    .content{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+    .small{
+        padding: 1rem;
+        background-color: red;
+        font-size: 0.5rem;
+    }
+
+    .big{
+        display: none;
+    }
+}
+
+@media (min-width: 792px){
+    .content{
+        width: clamp(300px, 100%, 800px);
+        /* height: 100vh; */
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .big{
+        padding: 2rem;
+        background-color: greenyellow;
+        font-size: 1.5rem;
+    }
+    .small{
+        display: none;
+    }
+}
